@@ -203,16 +203,11 @@ Focus: bring the full system together.
 
 Deliverable: a complete agentic runtime for safe code modernization.
 
-## Initial Modernization Recipes
+## Demo Modernization Recipe
 
-ModernFlow will start with a small set of focused recipes:
+ModernFlow will start with one focused modernization recipe for the demo. The first recipe should be narrow enough to validate the full workflow end to end while still showing the system's core value: repository-aware planning, scoped transformation, validation, repair, and PR creation.
 
-- React class component to function component
-- JavaScript to TypeScript starter migration
-- Legacy import cleanup
-- Package upgrade with compatibility checks
-- Test scaffold generation for selected files
-- Lint-driven code cleanup
+The recipe system will be designed to support more recipes later, but the initial goal is not to build a large recipe catalog.
 
 Each recipe should define:
 
@@ -248,14 +243,6 @@ ModernFlow should always prefer controlled modernization over broad autonomous c
 | Validation | Project-native shell commands |
 | Frontend | Next.js or React |
 | Deployment | Docker, Kubernetes-ready services |
-
-## Resume Positioning
-
-ModernFlow is designed to demonstrate production-grade AI engineering, not just prompting.
-
-Strong resume framing:
-
-> Built ModernFlow, a production-grade multi-agent code modernization system that indexes GitHub repositories, builds dependency-aware repo context, plans scoped modernization workflows, applies changes through checkpointed LangGraph execution, validates with project-native CI commands, performs one constrained repair retry on failures, and opens human-reviewable PRs with risk analysis and rollback notes.
 
 ## Current Status
 
